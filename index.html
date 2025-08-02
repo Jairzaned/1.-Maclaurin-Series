@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Introduction to Maclaurin Series</title>
+  <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      background: #f0f4f8;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: #007acc;
+      color: white;
+      padding: 1.5rem 2rem;
+      text-align: center;
+    }
+
+    main {
+      max-width: 800px;
+      margin: 2rem auto;
+      background: white;
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+      color: #004d80;
+    }
+
+    h2 {
+      margin-top: 1.8rem;
+      color: #006699;
+    }
+
+    ul {
+      margin-left: 1.5rem;
+    }
+
+    code {
+      background: #eef;
+      padding: 0.2rem 0.4rem;
+      border-radius: 4px;
+      font-family: 'Courier New', Courier, monospace;
+    }
+
+    .formula {
+      background: #f9f9f9;
+      padding: 1rem;
+      border-left: 4px solid #007acc;
+      font-size: 1.2rem;
+      margin: 1rem 0;
+    }
+
+    footer {
+      text-align: center;
+      margin: 2rem 0;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>📘 Introduction to the Maclaurin Series</h1>
+  </header>
+
+  <main>
+    <h2>🔢 What is the Maclaurin Series?</h2>
+    <p>
+      The <strong>Maclaurin Series</strong> is a special case of the Taylor Series, centered at <code>x = 0</code>.
+      It allows us to represent a function as an infinite sum of its derivatives evaluated at zero.
+    </p>
+
+    <div class="formula">
+      $$f(x) = f(0) + f'(0)x + \frac{f''(0)}{2!}x^2 + \frac{f^{(3)}(0)}{3!}x^3 + \cdots + \frac{f^{(n)}(0)}{n!}x^n + \cdots$$
+    </div>
+
+    <p>This expansion makes it possible to approximate complex functions using polynomials.</p>
+
+    <h2>🎯 Basic Applications</h2>
+    <ul>
+      <li><strong>Function Approximation:</strong> For functions like \( e^x \), \( \sin(x) \), \( \cos(x) \), and \( \ln(1 + x) \).</li>
+      <li><strong>Calculators & Computers:</strong> Internally use series to compute values.</li>
+      <li><strong>Physics & Engineering:</strong> Used in linearization and small-angle approximations.</li>
+      <li><strong>Numerical Methods:</strong> Helpful in integration, ODEs, and numerical simulations.</li>
+      <li><strong>Signal Processing:</strong> Used in approximating transfer functions and filters.</li>
+    </ul>
+  </main>
+
+  <footer>
+    🔬 Powered by Math & Code — HTML + CSS + Javascript 🔨🤖🔧
+  </footer>
+</body>
+</html>
